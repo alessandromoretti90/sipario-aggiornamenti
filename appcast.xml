@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Sipario</title>
+    <language>it</language>
+    <item>
+      <title>Versione 0.1</title>
+      <pubDate>Sat, 12 Dec 2026 11:10:19 GMT</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Prima versione con gli aggiornamenti automatici</li></ul>]]></description>
+      <enclosure url="https://github.com/alessandromoretti90/sipario-aggiornamenti/releases/download/v0.1/Sipario.zip" sparkle:edSignature="RSy/FZ+4up2CiovB7vfhN8xVmc5+LGfPiDUlIA5tf88IQNeLrUU6/7XC7nXsolLIWlZYM1KVd/GaB0p4nb4ABA==" length="4589664" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
