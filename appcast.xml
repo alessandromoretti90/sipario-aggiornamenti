@@ -4,6 +4,15 @@
     <title>Sipario</title>
     <language>it</language>
     <item>
+      <title>Versione 0.1.2</title>
+      <pubDate>Sat, 12 Dec 2026 14:15:54 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>L&#x27;ordine delle scene si ricorda per ogni combinazione di schermi</li><li>Le scene di uno schermo staccato restano normali nel dock</li><li>Trascina un&#x27;app a destra per tenerla sempre in vista, o fuori da Sipario per toglierla</li><li>Le cartelle colorate si aggiornano da sole</li><li>«Il Finder apre» anche col tasto destro sul Finder</li></ul>]]></description>
+      <enclosure url="https://github.com/alessandromoretti90/sipario-ota/releases/download/v0.1.2/Sipario.zip" sparkle:edSignature="YNJWNVbVomk8Fn5r7V6Yp++acW4kJllhJ6dk2lqr1UE1zR+vLYJ9lpJTLN0Xy+dTLFkCph8Sczi1r60eppdoAg==" length="4706975" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Versione 0.1.1</title>
       <pubDate>Sat, 12 Dec 2026 11:16:07 GMT</pubDate>
       <sparkle:version>2</sparkle:version>
