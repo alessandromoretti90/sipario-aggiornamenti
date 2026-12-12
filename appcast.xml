@@ -4,6 +4,15 @@
     <title>Sipario</title>
     <language>it</language>
     <item>
+      <title>Versione 0.1.1</title>
+      <pubDate>Sat, 12 Dec 2026 11:16:07 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Riga «Simbolo» centrata in Aspetto</li><li>Gli aggiornamenti arrivano da sipario-ota</li></ul>]]></description>
+      <enclosure url="https://github.com/alessandromoretti90/sipario-ota/releases/download/v0.1.1/Sipario.zip" sparkle:edSignature="9CAzrdEgLAB2OdqKlF0iFkVaf5oeIYcL2cxqUQig0BMl8Zpp1w/36uBviJOaQI4E1J5vX+YIgkX8mGyCp9tRBg==" length="4590897" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Versione 0.1</title>
       <pubDate>Sat, 12 Dec 2026 11:10:19 GMT</pubDate>
       <sparkle:version>1</sparkle:version>
