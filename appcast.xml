@@ -4,6 +4,15 @@
     <title>Sipario</title>
     <language>it</language>
     <item>
+      <title>Versione 0.1.4</title>
+      <pubDate>Sun, 13 Dec 2026 16:59:54 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Guida al primo avvio: chi apre Sipario per la prima volta trova una finestra in otto passi, con i permessi, le prime scene e le scelte principali</li><li>Nuova opzione «Apri Sipario all&#x27;avvio del Mac», anche in Impostazioni → Generali</li><li>Nuova icona e nuovo simbolo nella barra dei menu</li><li>Nel dock il numero delle notifiche di una scena non finisce più sotto la scena accesa accanto</li></ul>]]></description>
+      <enclosure url="https://github.com/alessandromoretti90/sipario-ota/releases/download/v0.1.4/Sipario.zip" sparkle:edSignature="fkDjQKygKxgEijPGAYCcelkN5gKeik8XKE9Xc1tlsdaWfnvIZoUQqdGMBUTAZHdb5cWcNH+P2tdOaavVGmPrAA==" length="5259830" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Versione 0.1.3</title>
       <pubDate>Sat, 12 Dec 2026 15:07:52 GMT</pubDate>
       <sparkle:version>4</sparkle:version>
