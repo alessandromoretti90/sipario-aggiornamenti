@@ -4,6 +4,15 @@
     <title>Sipario</title>
     <language>it</language>
     <item>
+      <title>Versione 0.2.0</title>
+      <pubDate>Mon, 14 Dec 2026 17:02:39 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Sipario ora ha una licenza: 7 giorni di prova, poi la compri una volta sola e vale per sempre (menu ◐ → Licenza…)</li><li>Trascinare un file fuori da una finestra disposta non mostra più le zone e non scambia le finestre</li></ul>]]></description>
+      <enclosure url="https://github.com/alessandromoretti90/sipario-ota/releases/download/v0.2.0/Sipario.zip" sparkle:edSignature="a81iB1wjvOolAsdYnAOlS3gF2IxU8C1rjr91FY5Ah7VVvJueq766wJfGetKHGKlGb4UfWtnH+qsvvteAoieOAA==" length="5431749" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Versione 0.1.5</title>
       <pubDate>Mon, 14 Dec 2026 13:07:02 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
