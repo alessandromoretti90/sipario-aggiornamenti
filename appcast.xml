@@ -4,6 +4,15 @@
     <title>Sipario</title>
     <language>it</language>
     <item>
+      <title>Versione 0.2.2</title>
+      <pubDate>Sat, 19 Dec 2026 15:55:24 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Finestre ridotte a icona: compaiono nel dock accanto al Cestino e restano lì a ogni cambio di scena. Un clic e la finestra torna fuori nella scena in cui sei.</li><li>Oltre 4 finestre ridotte: una tessera col numero apre l&#x27;elenco.</li><li>Se un&#x27;app cambia icona, Sipario la aggiorna da solo.</li></ul>]]></description>
+      <enclosure url="https://github.com/alessandromoretti90/sipario-ota/releases/download/v0.2.2/Sipario.zip" sparkle:edSignature="aCjLinVjdNBacHldZ4VcHqcVHgACVtE1/GQHc7omj8AU3S70criEMB/EsA3HV58AR/otcyz9jX0lnMiGKxwACA==" length="5600355" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Versione 0.2.1</title>
       <pubDate>Tue, 15 Dec 2026 09:33:05 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
